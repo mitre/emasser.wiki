@@ -1,0 +1,22 @@
+## Files:
+All settings are contained within the ``.env`` configuration file located at the root directory of the project. A `.env-example`` fiel is provided for references.
+
+If running ```emasser`` from an ruby gem (executable), place the ```.env``` file on the directory from which the command is executed.
+
+
+## Configuration:
+The environment variables contained in the ``.env`` belong to two categories; required or optional.
+Optional variables are given default values if not present.
+
+### Required:
+- ```EMASSER_API_KEY_API_KEY```: The API key
+- ```EMASSER_API_KEY_USER_UID```: The unique identifier of the eMASS user associated with EMASSER_API_KEY_API_KEY
+- ```EMASSER_HOST```: The FQDN of the eMASS server
+- ```EMASSER_KEY_FILE_PATH```: The eMASS key certificate (full path) in PEM format
+- ```EMASSER_CERT_FILE_PATH```: The eMASS client certificate (full path) in PEM format
+- ```EMASSER_KEY_PASSWORD```: The password for the key given in EMASSER_KEY_FILE_PATH
+### Optional
+- ``` EMASSER_CLIENT_SIDE_VALIDATION```: Use client side validation (true or false) - default true
+- ```EMASSER_VERIFY_SSL=<verify SSL```: Use SSL validation (true or false) - default true
+- ```EMASSER_VERIFY_SSL_HOST```: Use host SSL validation (true or false) - default true
+- ```EMASSER_DEBUGGING```: Turn debugging on/off (true or false) - default false
