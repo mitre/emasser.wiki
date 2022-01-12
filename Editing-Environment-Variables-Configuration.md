@@ -1,7 +1,7 @@
 ## Files:
-All settings are contained within the ``.env`` configuration file located at the root directory of the project. A `.env-example`` fiel is provided for references.
+All settings are contained within the ``.env`` configuration file located at the root directory of the project. A ```.env-example``` file is provided for references.
 
-If running ```emasser`` from an ruby gem (executable), place the ```.env``` file on the directory from which the command is executed.
+If running ```emasser``` from an ruby gem (executable), place the ```.env``` file on the directory from which the command is executed.
 
 
 ## Configuration:
