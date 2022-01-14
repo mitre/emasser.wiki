@@ -1,8 +1,9 @@
 ## Files:
 All settings are contained within the ``.env`` configuration file located at the root directory of the project. A ```.env-example``` file is provided for references.
 
-If running ```emasser``` from an ruby gem (executable), place the ```.env``` file on the directory from which the command is executed.
+If running ```emasser``` from a ruby gem (executable), place the ```.env``` file on the directory from which the command is executed.
 
+If running ```emasser``` from a docker container, add the ```.env``` and the appropriate eMASS certificates (key.pem and client.pem) to the root directory of the project.
 
 ## Configuration:
 The environment variables contained in the ``.env`` belong to two categories; required or optional.
