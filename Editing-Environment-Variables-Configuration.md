@@ -22,3 +22,4 @@ Optional variables are given default values if not present.
 - ```EMASSER_VERIFY_SSL=<verify SSL```: Use SSL validation (true or false) - default true
 - ```EMASSER_VERIFY_SSL_HOST```: Use host SSL validation (true or false) - default true
 - ```EMASSER_DEBUGGING```: Turn debugging on/off (true or false) - default false
+- ```EMASSER_CLI_DISPLAY_NULL```: Display null value fields (true or false) - default false
