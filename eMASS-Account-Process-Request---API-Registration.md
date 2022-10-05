@@ -8,7 +8,7 @@ Additional information and details on requesting access to eMASS can be found on
 
 **Note:** Most links on the DSCA website require CAC authentication.
 
-If you already have an eMASS account proceed to [API Registration](#-api-registration)
+If you already have an eMASS account proceed to [API Registration](##-api-registration)
 ## eMASS Account Access via Web Browser
 
 ## API Registration
