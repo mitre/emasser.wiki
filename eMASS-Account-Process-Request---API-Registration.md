@@ -8,29 +8,40 @@ Additional information and details on requesting access to eMASS can be found on
 
 **Note:** Most links on the DSCA website require CAC authentication.
 
-If you already have an eMASS account proceed to [API Registration](##-api-registration)
+If you already have an eMASS account proceed to [API Registration](#api-registration)
 ## eMASS Account Access via Web Browser
+To request a National Industrial Security Program (NISP) eMASS account, cleared defense contractors must:
+1. Have or obtain a DoD Common Access Card (CAC) through the DoD Sponsoring organization.
+2. Complete the DISA [Cyber Awareness Challenge](https://public.cyber.mil/training/cyber-awareness-challenge/) training (no CAC required). 
+3. Complete the DISA eMASS [Computer Based Training](https://rmfks.osd.mil/rmfresources/eMASS/CBT_Sept2018/index.aspx) (CBT).
+4. Complete the sponsor organization System Authorization Access Request (SAAR) form.
+   * [NISP eMASS Account Request and Access Procedures](https://www.dcsa.mil/Portals/91/Documents/CTP/tools/NISP-eMASS_Account_Request_and_Access_Procedures1.pdf)
+   * [Industry SAAR Instructions](https://www.dcsa.mil/Portals/91/Documents/CTP/tools/Industry_SAAR_Instructions_3_26_2019.pdf)
+   * [Industry SAAR Form](https://www.dcsa.mil/Portals/91/Documents/CTP/tools/Industry_SAAR_Form.pdf)
+   * [Field Office Facilities](https://www.dcsa.mil/ma/ctp/locations/)
+5. Submit all artifacts (above) to DCSA NAO eMASS mailbox at: [dcsa.quantico.dcsa.mbx.emass@mail.mil](mailto:dcsa.quantico.dcsa.mbx.emass@mail.mil) 
+6. Access [NISP eMASS](https://nisp.emass.apps.mil/) instance and add the new certificate credentials to your user account.
+
+**Notes:**
+ * When completing the SAAR form select an Identity Role that can be granted `API Data Access` privileges. Consult with the eMASS owner organization for the proper role.
+ * NISP eMASS Account Request and Access Procedures guide are found [here](https://www.dcsa.mil/Portals/91/Documents/CTP/tools/NISP-eMASS_Account_Request_and_Access_Procedures1.pdf)
 
 ## API Registration
-Requirements:
+### Requirements:
 * User registering an API client must have a valid CAC.
-* If actionable requests (POST, PUT, or DELETE) are used, an account in the Sponsoring Organization eMASS instance is required.
+* If actionable requests (POST, PUT, or DELETE) are required, an account in the Sponsoring Organization eMASS instance is required.
+
+### Process
 For a cleared defense contractor to utilize the emasser API client, the Sponsoring Organization needs to register the emasser API client within their eMASS instance.
 1. Sponsoring Organizations must provision a non-person entity (NPE) certificate to be used with their eMASS instance. The NPE certificate is:
   * Used on all API calls to eMASS instance.
-  * Used with the [URL]/api/api-key endpoint to register the NPE certificate & obtain an API-key.
+  * Used with the [eMASS_URL]/api/api-key endpoint to register the NPE certificate & obtain an API-key.
 2. The API-key must be provided in the request header for all endpoint calls. 
 3. To use the emasser API client for actionable requests, users must grant permissions for the client from their eMASS User Profile in the API Data Access section by selecting a checkbox for the applicable client and clicking [Save]
 
+## Accessing eMASS via the API
+To access a Sponsoring Organization via the `emasser` eMASS client:
+1. The API-key (`api-key`) must be provided in the request header for all endpoint calls.
+2. The User unique identifier (`user-id`) key must be provided in the request header for all PUT, POST, and DELETE endpoint calls.
 
-
-## Register External Application (emasser)
-ew users will need to register an API key with the eMASS development team prior to accessing the site for the first time. The eMASS API requires a client certificate (SSL/TLS, PKI only) where {url}/api/api-key (POST) is used to register the client certificate.
-Every call to the eMASS API will require the use of the agreed upon public key certificate and API key. The API key must be provided in the request header for all endpoint calls (api-key). If the service receives an untrusted certificate or API key, a 401-error response code will be returned along with an error message.
-## Approve API Client for Actionable Requests
-Actionable requests are:
-  - PUT
-  - POST
-  - DELETE
-Users are required to log-in to eMASS and grant permissions for a client to update data within eMASS on their behalf. This is only required for actionable requests (PUT, POST, DELETE). The Registration endpoint and all GET requests can be accessed without completing this process with the correct permissions. Please note that leaving a field parameter blank (for PUT/POST requests) has the potential to clear information in the active eMASS records.
-Users can grant permissions for the client from their eMASS User Profile in the API Data Access section by selecting a checkbox for the applicable client and clicking [Save].
+**Note:** For DoD users this is the DoD ID Number (EIDIPI) on their DoD CAC.
