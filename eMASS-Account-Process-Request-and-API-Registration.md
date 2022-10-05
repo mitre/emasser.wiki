@@ -3,10 +3,11 @@ The instructions listed in this document are intended:
 * For a client application programming interface (API; e.g., emasser) that requires access to a Sponsoring Organization’s eMASS instance.
 
 The eMASS is a government-owned, web-based application with a broad range of services for comprehensive and fully integrated cybersecurity management. Features include dashboard reporting, controls scorecard measurement, and generation of a system security authorization package.
-A client eMASS API (e.g., emasser is one specific client) is any application that communicates with Sponsoring Organization’s eMASS instance via representational state transfer (REST) API .
-Additional information and details on requesting access to eMASS can be found on the [DCSA Website](https://www.dcsa.mil/mc/ctp/tools/) eMASS tab.
+A client eMASS API (e.g., emasser is one specific client) is any application that communicates with Sponsoring Organization’s eMASS instance via representational state transfer (REST) API that enables users to perform assessments and complete actions associated with system records.
 
-**Note:** Most links on the DSCA website require CAC authentication.
+**Notes:**
+- Most links on the DSCA website require CAC authentication.
+- For detail information on requesting access to eMASS can be found on the [DCSA Website](https://www.dcsa.mil/mc/ctp/tools/) eMASS tab.
 
 If you already have an eMASS account proceed to [API Registration](#api-registration)
 ## eMASS Account Access via Web Browser
@@ -33,9 +34,10 @@ To request a National Industrial Security Program (NISP) eMASS account, cleared 
 
 ### Process
 For a cleared defense contractor to utilize the emasser API client, the Sponsoring Organization needs to register the emasser API client within their eMASS instance.
-1. Sponsoring Organizations must provision a non-person entity (NPE) certificate to be used with their eMASS instance. The NPE certificate is:
-  * Used on all API calls to eMASS instance.
-  * Used with the [eMASS_URL]/api/api-key endpoint to register the NPE certificate & obtain an API-key.
+1. The Sponsoring Organization eMASS development team must provide and register new users with an API key (`api-key`) prior to accessing the site for the first time.
+2. The Sponsoring Organizations must provision a non-person entity (NPE) certificate to be used with their eMASS instance. The NPE certificate is:
+   * Used on all API calls to eMASS instance.
+   * Used with the [eMASS_URL]/api/api-key endpoint to register the NPE certificate & obtain an API-key.
 2. The API-key must be provided in the request header for all endpoint calls. 
 3. To use the emasser API client for actionable requests, users must grant permissions for the client from their eMASS User Profile in the API Data Access section by selecting a checkbox for the applicable client and clicking [Save]
 
@@ -43,5 +45,6 @@ For a cleared defense contractor to utilize the emasser API client, the Sponsori
 To access a Sponsoring Organization via the `emasser` eMASS client:
 1. The API-key (`api-key`) must be provided in the request header for all endpoint calls.
 2. The User unique identifier (`user-id`) key must be provided in the request header for all PUT, POST, and DELETE endpoint calls.
+3. If the service receives an untrusted certificate or API key, a 401-error response code will be returned along with an error message.
 
 **Note:** For DoD users this is the DoD ID Number (EIDIPI) on their DoD CAC.
