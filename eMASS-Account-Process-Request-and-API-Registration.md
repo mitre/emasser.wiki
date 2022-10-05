@@ -56,9 +56,9 @@ To access a Sponsoring Organization via the `emasser` eMASS client:
 2. The API-key (`api-key`) must be provided in the request header for all endpoint calls.
 3. The User unique identifier (`user-id`) key must be provided in the request header for all PUT, POST, and DELETE endpoint calls.
 4. Example `curl` endpoint command for retrieving all systems:
-``` curl
-curl -X GET -d -L "URL/api/systems/" --cert client.pem:certpassword --key key.pem -H "api-key:the-api-key-value"
-```
+    ``` curl
+    curl -X GET -d -L "URL/api/systems/" --cert client.pem:certpassword --key key.pem -H "api-key:the-api-key-value"
+    ```
 
 
 4. If the service receives an untrusted certificate or API key, a 401-error response code will be returned along with an error message.
