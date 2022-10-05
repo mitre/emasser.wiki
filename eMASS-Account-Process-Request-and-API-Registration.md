@@ -30,21 +30,36 @@ To request a National Industrial Security Program (NISP) eMASS account, cleared 
 ## API Registration
 ### Requirements:
 * User registering an API client must have a valid CAC.
+* The `user-id` used with the API client is the DoD ID Number (EIDIPI) provided on the DoD CAC.
 * If actionable requests (POST, PUT, or DELETE) are required, an account in the Sponsoring Organization eMASS instance is required.
 
 ### Process
 For a cleared defense contractor to utilize the emasser API client, the Sponsoring Organization needs to register the emasser API client within their eMASS instance.
-1. The Sponsoring Organization eMASS development team must provide and register new users with an API key (`api-key`) prior to accessing the site for the first time.
-2. The Sponsoring Organizations must provision a non-person entity (NPE) certificate to be used with their eMASS instance. The NPE certificate is:
-   * Used on all API calls to eMASS instance.
-   * Used with the [eMASS_URL]/api/api-key endpoint to register the NPE certificate & obtain an API-key.
-2. The API-key must be provided in the request header for all endpoint calls. 
-3. To use the emasser API client for actionable requests, users must grant permissions for the client from their eMASS User Profile in the API Data Access section by selecting a checkbox for the applicable client and clicking [Save]
+1. The Sponsoring Organizations must provision a non-person entity (NPE) certificate to be used with their eMASS instance.
+2. Obtain an API-key (`api-key`):
+   * The eMASS Sponsoring Organization development team provides and registered the API-key
+   * Used with the [eMASS_URL]/api/api-key endpoint to register the NPE certificate & obtain an API-key
+   * Example:
+       - ```curl -X POST -d -L "[URL]/api/api-key" --cert .\cert.cer --key .\private.key```
+3. Authorize the API client to perform actionable requests:
+   * user must grant permissions for the client from their eMASS User Profile in the `API Data Access` section by selecting a checkbox for the applicable client and clicking [Save]
+
+    ![image](https://user-images.githubusercontent.com/13986875/194156295-5317c0bc-2d25-41de-b5ab-985ae0ac553f.png)
+
+
 
 ## Accessing eMASS via the API
 To access a Sponsoring Organization via the `emasser` eMASS client:
-1. The API-key (`api-key`) must be provided in the request header for all endpoint calls.
-2. The User unique identifier (`user-id`) key must be provided in the request header for all PUT, POST, and DELETE endpoint calls.
-3. If the service receives an untrusted certificate or API key, a 401-error response code will be returned along with an error message.
+1. Use the provided NPE Certificate for every endpoint call
+    * client cert (e.g., .pem or .cer)
+    * private key (e.g., .pem or .key)
+2. The API-key (`api-key`) must be provided in the request header for all endpoint calls.
+3. The User unique identifier (`user-id`) key must be provided in the request header for all PUT, POST, and DELETE endpoint calls.
+4. Example `curl` endpoint command for retrieving all systems:
+``` curl
+curl -X GET -d -L "URL/api/systems/" --cert client.pem:certpassword --key key.pem -H "api-key:the-api-key-value"
+```
 
-**Note:** For DoD users this is the DoD ID Number (EIDIPI) on their DoD CAC.
+
+4. If the service receives an untrusted certificate or API key, a 401-error response code will be returned along with an error message.
+
