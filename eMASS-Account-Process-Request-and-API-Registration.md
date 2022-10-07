@@ -7,7 +7,7 @@ A client eMASS API (e.g., emasser is one specific client) is any application tha
 
 **Notes:**
 - Most links on the DSCA website require CAC authentication.
-- For detail information on requesting access to eMASS can be found on the [DCSA Website](https://www.dcsa.mil/mc/ctp/tools/) eMASS tab.
+- Detailed information on requesting access to eMASS can be found on the [DCSA Website](https://www.dcsa.mil/mc/ctp/tools/) eMASS tab.
 
 If you already have an eMASS account proceed to [API Registration](#api-registration)
 ## eMASS Account Access via Web Browser
