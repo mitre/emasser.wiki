@@ -1,6 +1,6 @@
-The instructions listed in this document are intended:
-* For anyone requesting access to any Sponsoring Organization’s instance of the Enterprise Mission Assurance Support Service (eMASS).
-* For a client application programming interface (API; e.g., emasser) that requires access to a Sponsoring Organization’s eMASS instance.
+The instructions listed in this document are intended for:
+* Anyone requesting access to any Sponsoring Organization’s instance of the Enterprise Mission Assurance Support Service (eMASS).
+* A client application programming interface (API; e.g., emasser) that requires access to a Sponsoring Organization’s eMASS instance.
 
 The eMASS is a government-owned, web-based application with a broad range of services for comprehensive and fully integrated cybersecurity management. Features include dashboard reporting, controls scorecard measurement, and generation of a system security authorization package.
 A client eMASS API (e.g., emasser is one specific client) is any application that communicates with Sponsoring Organization’s eMASS instance via representational state transfer (REST) API that enables users to perform assessments and complete actions associated with system records.
