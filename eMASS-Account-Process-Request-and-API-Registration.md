@@ -21,7 +21,7 @@ To request a National Industrial Security Program (NISP) eMASS account, cleared 
    * [Industry SAAR Form](https://www.dcsa.mil/Portals/91/Documents/CTP/tools/Industry_SAAR_Form.pdf)
    * [Field Office Facilities](https://www.dcsa.mil/ma/ctp/locations/)
 5. Submit all artifacts (above) to:
-   * DCSA NAO eMASS mailbox at: [dcsa.quantico.dcsa.mbx.emass@mail.mil](mailto:dcsa.quantico.dcsa.mbx.emass@mail.mil)
+   * DCSA NISP Authorization Office (NAO) eMASS [mailbox](mailto:dcsa.quantico.dcsa.mbx.emass@mail.mil)
    * Or your organization's eMASS instance representative
 6. Access [NISP eMASS](https://nisp.emass.apps.mil/) instance and add the new certificate credentials to your user account.
 
@@ -40,15 +40,19 @@ For a cleared defense contractor to utilize the emasser API client, the Sponsori
 1. The Sponsoring Organizations must provision a non-person entity (NPE) certificate to be used with their eMASS instance.
 2. Obtain an API-key (`api-key`):
    * The eMASS Sponsoring Organization development team provides and registered the API-key
-   * Used with the [eMASS_URL]/api/api-key endpoint to register the NPE certificate & obtain an API-key
-   * Example:
+   * Use the [eMASS_URL]/api/api-key endpoint to register the NPE certificate & obtain an API-key
+   * This can be accomplished using `curl` or `emasser`:
        - ```curl -X POST -d -L "[URL]/api/api-key" --cert .\cert.cer --key .\private.key```
+       - ```emasser post register cert```
+
+       **Note**: Using `emasser` to obtain the `api-key` requires that [environmental variables](https://github.com/mitre/emasser/wiki/Editing-Environment-Variables-Configuration) are properly set.
+
 3. Authorize the API client to perform actionable requests:
    * user must grant permissions for the client from their eMASS User Profile in the `API Data Access` section by selecting a checkbox for the applicable client and clicking [Save]
 
     ![image](https://user-images.githubusercontent.com/13986875/194156295-5317c0bc-2d25-41de-b5ab-985ae0ac553f.png)
 
-
+**Note**: Using `emasser` to register to optain the `api-key` requires that [environmental variables](https://github.com/mitre/emasser/wiki/Editing-Environment-Variables-Configuration) are properly set.
 
 ## Accessing eMASS via the API
 To access a Sponsoring Organization via the `emasser` eMASS client:
@@ -61,7 +65,5 @@ To access a Sponsoring Organization via the `emasser` eMASS client:
     ``` curl
     curl -X GET -d -L "URL/api/systems/" --cert client.pem:certpassword --key key.pem -H "api-key:the-api-key-value"
     ```
-
-
-4. If the service receives an untrusted certificate or API key, a 401-error response code will be returned along with an error message.
+5. If the service receives an untrusted certificate or API key, a 401-error response code will be returned along with an error message.
 
