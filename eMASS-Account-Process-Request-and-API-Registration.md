@@ -22,7 +22,7 @@ To request a National Industrial Security Program (NISP) eMASS account, cleared 
    * [Field Office Facilities](https://www.dcsa.mil/ma/ctp/locations/)
 5. Submit all artifacts (above) to:
    * DCSA NAO eMASS mailbox at: [dcsa.quantico.dcsa.mbx.emass@mail.mil](mailto:dcsa.quantico.dcsa.mbx.emass@mail.mil)
-   * Your organization's eMASS instance representative
+   * Or your organization's eMASS instance representative
 6. Access [NISP eMASS](https://nisp.emass.apps.mil/) instance and add the new certificate credentials to your user account.
 
 **Notes:**
