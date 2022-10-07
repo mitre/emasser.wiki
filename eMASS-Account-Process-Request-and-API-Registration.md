@@ -6,7 +6,7 @@ The eMASS is a government-owned, web-based application with a broad range of ser
 A client eMASS API (e.g., emasser is one specific client) is any application that communicates with Sponsoring Organization’s eMASS instance via representational state transfer (REST) API that enables users to perform assessments and complete actions associated with system records.
 
 **Notes:**
-- Most links on the DSCA website require CAC authentication.
+- Most links on the DCSA website require CAC authentication.
 - Detailed information on requesting access to eMASS can be found on the [DCSA Website](https://www.dcsa.mil/mc/ctp/tools/) eMASS tab.
 
 If you already have an eMASS account proceed to [API Registration](#api-registration)
