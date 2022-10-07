@@ -24,3 +24,7 @@ Optional variables are given default values if not present.
 - ```EMASSER_DEBUGGING```: Turn debugging on/off (true or false) - default false
 - ```EMASSER_CLI_DISPLAY_NULL```: Display null value fields (true or false) - default true
 - ```EMASSER_EPOCH_TO_DATETIME```: Convert epoch to data/time value (true or false) - default false
+
+**Notes:**
+  * ```EMASSER_API_KEY_API_KEY``` The API key is obtain by invoking the ``emasser post register cert`` endpoint command
+  * ```EMASSER_API_KEY_USER_UID``` For DoD users this is the DoD ID Number (EIDIPI) on their DoD CAC.
