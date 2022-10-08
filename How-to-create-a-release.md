@@ -1,5 +1,6 @@
 # Pre-Release
 - Make all necessary modification via a Pull request
+- **Ensure to change the [emasser version](https://github.com/mitre/emasser/blob/main/lib/emasser/version.rb)**
 - Merge the pull request into the main branch
 - A `Draft` release is generated with then next release number
 
