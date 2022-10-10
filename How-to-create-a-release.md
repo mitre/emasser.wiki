@@ -4,6 +4,8 @@
 - Merge the pull request into the main branch
 - A `Draft` release is generated with then next release number
 
+**NOTE:** ***If the [emasser version](https://github.com/mitre/emasser/blob/main/lib/emasser/version.rb) number is not changed, the RubyGem will not be published to the GitHub Package Registry (GPR) or to the RubyGems registry due to duplicate version not being allowed.***
+
 # Release
 * Go to the [Releases page](https://github.com/mitre/emasser/releases) 
 * Click on the newly created `Draft` release button (the release numeric value)
