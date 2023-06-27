@@ -13,10 +13,23 @@
 * On the release pages click the edit button
     ![image](https://user-images.githubusercontent.com/13986875/194678587-d5546788-d953-4408-b730-4133fc24f4f3.png)
 * Ensure that the tile matches the tag version number
-* Make any necessary comments on the blocks provided `Changes` or `Features`
+  * May need to create a new tag to match the release title
+
+    ![image](https://github.com/mitre/emasser/assets/13986875/753a70ea-78c6-4849-887f-4410d39fd3ae)
+
+  * The release title is the release version number
+
+    ![image](https://github.com/mitre/emasser/assets/13986875/45973dda-b551-41e1-a654-aecdd5e5e0d1)
+
+* Change the comment blocks as needed (make sure `What's New` is the top block):
+  * Replace the block title `## Features` with `## What's New`
+  * Replace the block title `## Changes` with `## What's Changed`
+
+* Make sure that the `Set as the latest release` checkbox is selected
+
 * Click the `Publish release` button
 
-  ![image](https://user-images.githubusercontent.com/13986875/194678852-d681412e-0328-46b0-b82b-308633c6fd8f.png)
+  ![image](https://github.com/mitre/emasser/assets/13986875/984d40e7-428e-4fc2-ba00-31fd52fdedd1)
 
 # Post-Release
 * Verify that the following emasser package was generated and release to the appropriate registries:
