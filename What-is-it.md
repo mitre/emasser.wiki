@@ -5,7 +5,7 @@ For detail content information about the `eMASS` API references the [**eMASS API
 
 For detail features provided by the `eMASSer` CLI references the [**eMASSerCLI Features**](docs/features.md) page.
 
-## eMASSerArchitecture
+## eMASSer Architecture
 The `eMASSer` CLI implements the `emass_client` ruby gem to communicate with an `eMASS` instance via the `eMASS API` as depicted in the diagram below:
 <div align="center">
 
