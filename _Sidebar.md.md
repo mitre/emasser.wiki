@@ -10,7 +10,8 @@
 ***
 
 ### Table of Content
-* [Architecture Diagram](https://github.com/mitre/emasser/wiki/What-is-it)
+* [Home](https://github.com/mitre/emasser/wiki)
+* [Architecture Diagram](https://github.com/mitre/emasser/wiki/Architecture-Diagram)
 * [How to create a release](https://github.com/mitre/emasser/wiki/How-to-create-a-release)
 * [Editing Environment Variables Configuration](https://github.com/mitre/emasser/wiki/Editing-Environment-Variables-Configuration)
 * [eMASS Account Process Request and API Registration](https://github.com/mitre/emasser/wiki/eMASS-Account-Process-Request-and-API-Registration)
