@@ -4,7 +4,7 @@
 
 ***<h2>eMASSer</h2>***
 
-***<p style="text-align: center;">Automates interactions with eMASS</p>***
+***Automates interactions with eMASS***
 </div>
 
 ***
