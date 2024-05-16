@@ -4,7 +4,7 @@
 </div>
 
 <div align="center">
-***<h2>eMASSer</h2>***
+<h2>eMASSer</h2>
 
 ***Automates interactions with eMASS***
 </div>
