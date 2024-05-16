@@ -6,7 +6,7 @@ For detail content information about the `eMASS` API references the [**eMASS API
 For detail features provided by the `eMASSer` CLI references the [**eMASSer CLI Features**](https://mitre.github.io/emasser/docs/features.html) page.
 
 ### Release History
-
+* [Latest](https://github.com/mitre/emasser/releases/latest)
 * [3.12.0](https://github.com/mitre/emasser/releases/tag/3.12.0)
 * [3.10.0](https://github.com/mitre/emasser/releases/tag/3.10.0)
 * [3.4.1](https://github.com/mitre/emasser/releases/tag/3.4.1)
