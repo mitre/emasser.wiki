@@ -11,4 +11,4 @@
 
 ### Table of Content
 * [What is it](https://github.com/mitre/emasser/wiki/What-is-it)
-* [How to create a release](https://github.com/mitre/emasser/wiki/What-is-it)
+* [How to create a release](https://github.com/mitre/emasser/wiki/How-to-create-a-release)
