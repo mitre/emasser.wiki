@@ -1,9 +1,7 @@
 <div align="center">
 
 ![image](https://github.com/mitre/emasser/assets/13986875/bac89ce8-67c7-4e56-9fc3-032e73d95893)
-</div>
 
-<div align="center">
 <h2>eMASSer</h2>
 
 ***Automates interactions with eMASS***
