@@ -3,7 +3,7 @@
 ## Documentation
 For detail content information about the `eMASS` API references the [**eMASS API Specification**](https://mitre.github.io/emass_client/docs/redoc/) page.
 
-For detail features provided by the `eMASSer` CLI references the [**eMASSerCLI Features**](docs/features.md) page.
+For detail features provided by the `eMASSer` CLI references the [**eMASSer CLI Features**](docs/features.md) page.
 
 ### Release History
 
