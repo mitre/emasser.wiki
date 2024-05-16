@@ -5,7 +5,7 @@
 
 <h2>eMASSer an API CLI</h2>
 
-***Automates interactions with eMASS***
+**Automates interactions with eMASS**
 </div>
 
 ***
