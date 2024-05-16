@@ -1,7 +1,7 @@
 
 <div align="center">
 
-![image](https://github.com/mitre/emasser/assets/13986875/bac89ce8-67c7-4e56-9fc3-032e73d95893)
+  ![image](https://github.com/mitre/emasser/assets/13986875/bac89ce8-67c7-4e56-9fc3-032e73d95893)
 
   ***<h2>eMASSer an API CLI</h2>***
 
