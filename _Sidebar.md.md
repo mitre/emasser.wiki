@@ -8,7 +8,6 @@
 </div>
 
 ***
-
 ### Table of Content
 * [Home](https://github.com/mitre/emasser/wiki)
 * [Architecture Diagram](https://github.com/mitre/emasser/wiki/Architecture-Diagram)
