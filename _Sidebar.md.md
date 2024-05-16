@@ -2,7 +2,7 @@
 
 ![image](https://github.com/mitre/emasser/assets/13986875/bac89ce8-67c7-4e56-9fc3-032e73d95893)
 
-***<h3>eMASSer</h3>***
+***<h2>eMASSer</h2>***
 
 ***Automates interactions with eMASS***
 </div>
