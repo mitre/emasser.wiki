@@ -7,7 +7,7 @@ _**Automates interactions with eMASS**_
 </div>
 
 ***
-### Table of Content
+### Table of Contents
 * [Home](https://github.com/mitre/emasser/wiki)
 * [Architecture Diagram](https://github.com/mitre/emasser/wiki/Architecture-Diagram)
 * [How to create a release](https://github.com/mitre/emasser/wiki/How-to-create-a-release)
