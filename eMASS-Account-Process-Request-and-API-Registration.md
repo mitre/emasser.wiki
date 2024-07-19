@@ -5,9 +5,9 @@ The instructions listed in this document are intended for:
 The eMASS is a government-owned, web-based application with a broad range of services for comprehensive and fully integrated cybersecurity management. Features include dashboard reporting, controls scorecard measurement, and generation of a system security authorization package.
 A client eMASS API (e.g., emasser is one specific client) is any application that communicates with Sponsoring Organization’s eMASS instance via representational state transfer (REST) API that enables users to perform assessments and complete actions associated with system records.
 
-**Notes:**
-- Most links on the DCSA website require CAC authentication.
-- Detailed information on requesting access to eMASS can be found on the [DCSA Website](https://www.dcsa.mil/mc/ctp/tools/) eMASS tab.
+>[!TIP]
+>- Most links on the DCSA website require CAC authentication.
+>- Detailed information on requesting access to eMASS can be found on the [DCSA Website](https://www.dcsa.mil/mc/ctp/tools/) eMASS tab.
 
 If you already have an eMASS account proceed to [API Registration](#api-registration)
 ## eMASS Account Access via Web Browser
@@ -25,9 +25,9 @@ To request a National Industrial Security Program (NISP) eMASS account, cleared 
    * Or your organization's eMASS instance representative
 6. Access [NISP eMASS](https://nisp.emass.apps.mil/) instance and add the new certificate credentials to your user account.
 
-**Notes:**
- * When completing the SAAR form select an Identity Role that can be granted `API Data Access` privileges. Consult with the eMASS owner organization for the proper role.
- * NISP eMASS Account Request and Access Procedures guide are found [here](https://www.dcsa.mil/Portals/91/Documents/CTP/tools/NISP-eMASS_Account_Request_and_Access_Procedures1.pdf)
+>[!TIP]
+>- When completing the SAAR form select an Identity Role that can be granted `API Data Access` privileges. Consult with the eMASS owner organization for the proper role.
+>- NISP eMASS Account Request and Access Procedures guide are found [here](https://www.dcsa.mil/Portals/91/Documents/CTP/tools/NISP-eMASS_Account_Request_and_Access_Procedures1.pdf)
 
 ## API Registration
 ### Requirements:
@@ -50,9 +50,13 @@ For a cleared defense contractor to utilize the emasser API client, the Sponsori
 3. Authorize the API client to perform actionable requests:
    * user must grant permissions for the client from their eMASS User Profile in the `API Data Access` section by selecting a checkbox for the applicable client and clicking [Save]
 
-    ![image](https://user-images.githubusercontent.com/13986875/194156295-5317c0bc-2d25-41de-b5ab-985ae0ac553f.png)
+<div align="center">
 
-**Note**: Using `emasser` to register to optain the `api-key` requires that [environmental variables](https://github.com/mitre/emasser/wiki/Editing-Environment-Variables-Configuration) are properly set.
+  ![image](https://github.com/user-attachments/assets/cf873625-17b7-47f5-8e53-c95ad4f7dbb8)
+</div>
+
+>[!NOTE]
+>Using `eMASSer` register endpoint to obtain the `api-key` requires that [environmental variables](https://github.com/mitre/emasser/wiki/Editing-Environment-Variables-Configuration) are properly set.
 
 ## Accessing eMASS via the API
 To access a Sponsoring Organization via the `emasser` eMASS client:
