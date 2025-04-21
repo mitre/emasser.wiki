@@ -9,7 +9,7 @@ A client eMASS API (e.g., eMASSer is one specific client) is any application tha
 >- Most links on the DCSA website require CAC authentication.
 >- Detailed information on requesting access to eMASS can be found on the [DCSA Website](https://www.dcsa.mil/mc/ctp/tools/) eMASS tab.
 
-If you already have an eMASS account proceed to [API Registration](#api-registration)
+If you already have an eMASS account proceed to [API Registration](#api-client-registration)
 ## eMASS Account Access via Web Browser
 To request a National Industrial Security Program (NISP) eMASS account, cleared defense contractors must:
 1. Have or obtain a DoD Common Access Card (CAC) through the DoD Sponsoring organization.
@@ -29,11 +29,16 @@ To request a National Industrial Security Program (NISP) eMASS account, cleared 
 >- When completing the SAAR form select an Identity Role that can be granted `API Data Access` privileges. Consult with the eMASS owner organization for the proper role.
 >- NISP eMASS Account Request and Access Procedures guide are found [here](https://www.dcsa.mil/Portals/91/Documents/CTP/tools/NISP-eMASS_Account_Request_and_Access_Procedures1.pdf)
 
-## API Registration
+## API Client Registration
 ### Requirements:
-* User registering an API client must have a valid CAC.
-* The `user-id` used with the API client is the DoD ID Number (EIDIPI) provided on the DoD CAC.
-* If actionable requests (POST, PUT, or DELETE) are required, an account in the Sponsoring Organization eMASS instance is required.
+* A PKI-valid/trusted client certificate
+* An API key
+
+### Optional:
+* A Unique user identifier `user-uid` for identity provider of the Agency. This key is required in the request header for POST, PUT, and DELETE endpoint calls when an API client account is configured to require taking action on behalf of a user account per organizational policy.
+>[!NOTE]
+>- For DoD, this is the DoD ID Number (EDIPI) on their DoD CAC.
+>- For certain integrations, the `user-uid` header is not required.
 
 ### Process
 For a cleared defense contractor to utilize the eMASSer API client, the Sponsoring Organization needs to register the eMASSer API client within their eMASS instance.
@@ -47,8 +52,9 @@ For a cleared defense contractor to utilize the eMASSer API client, the Sponsori
 
        **Note**: Using `emasser` to obtain the `api-key` requires that [environmental variables](https://github.com/mitre/emasser/wiki/Editing-Environment-Variables-Configuration) are properly set.
 
-3. Authorize the API client to perform actionable requests:
-   * user must grant permissions for the client from their eMASS User Profile in the `API Data Access` section by selecting a checkbox for the applicable client and clicking [Save]
+3. Approve the API client to perform actionable requests:
+   * For actionable requests, some organizations’ policies require an API client application to take action on behalf of an existing user account with permissions.
+   * If the eMASS requires that the API client be configured to taking action on behalf of a user’s account, permission is granted for the client from their eMASS **_User Profile_** in the **_API Data Access_** card by selecting a checkbox for the applicable client and clicking [Save].
 
 <div align="center">
 
